@@ -14,7 +14,7 @@ My personal portfolio: experience, certifications, and write-ups of my security 
 ## Featured projects
 
 - [Home SOC Lab](https://github.com/alecbiddinger/Home-SOC-Lab): Wazuh monitoring Windows and Ubuntu endpoints in VirtualBox, with documented detection scenarios.
-- Agentic AI for Security Operations: a self-hosted AI agent run with least privilege and sandboxed command execution, with security use cases planned (no public repository).
+- Agentic AI for Security Operations: a self-hosted AI agent built with least privilege, sandboxed execution, and a synced knowledge base, designed for threat-intel summarization, IOC extraction, detection-rule drafting, and SOC alert triage (private GitHub repository).
 - [Python SIEM Log Parser](https://github.com/alecbiddinger/Python-SIEM-Log-Parser): flags repeated SSH login failures and successful logins that follow them.
 - [IT Troubleshooting Toolbox](https://github.com/alecbiddinger/it-toolbox): a disposable Docker container of network diagnostics, with CI-tested helper scripts.
 
