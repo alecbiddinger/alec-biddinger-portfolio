@@ -1,6 +1,6 @@
 # Alec Biddinger — Security Operations Portfolio
 
-My personal portfolio: experience, certifications, and write-ups of my security projects, including a Wazuh home SOC lab, a Python SSH log parser, and a Docker-based troubleshooting toolbox.
+My personal portfolio: experience, certifications, and write-ups of my security projects, including a Wazuh home SOC lab, a self-hosted AI agent for security operations, a Python SSH log parser, and a Docker-based troubleshooting toolbox.
 
 **Live site: https://alecbiddinger.vercel.app**
 
@@ -14,6 +14,7 @@ My personal portfolio: experience, certifications, and write-ups of my security 
 ## Featured projects
 
 - [Home SOC Lab](https://github.com/alecbiddinger/Home-SOC-Lab): Wazuh monitoring Windows and Ubuntu endpoints in VirtualBox, with documented detection scenarios.
+- Agentic AI for Security Operations: a self-hosted AI agent run with least privilege and sandboxed command execution, with security use cases planned (no public repository).
 - [Python SIEM Log Parser](https://github.com/alecbiddinger/Python-SIEM-Log-Parser): flags repeated SSH login failures and successful logins that follow them.
 - [IT Troubleshooting Toolbox](https://github.com/alecbiddinger/it-toolbox): a disposable Docker container of network diagnostics, with CI-tested helper scripts.
 
